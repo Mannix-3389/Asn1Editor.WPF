@@ -1,0 +1,16 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Tests/">
+    <Project Path="Asn1Editor.Tests/Asn1Editor.Tests.csproj" />
+  </Folder>
+  <Project Path="Asn1Editor.Wpf.Controls/Asn1Editor.Wpf.Controls.csproj"/>
+  <Project Path="Asn1Editor/Asn1Editor.csproj">
+    <Platform Solution="*|x64" Project="x64" />
+    <Platform Solution="*|x86" Project="x86" />
+  </Project>
+  <Project Path="SysadminsLV.Asn1Editor.Core/SysadminsLV.Asn1Editor.Core.csproj" />
+</Solution>
